@@ -52,3 +52,9 @@ footer img{height:28px;width:auto;opacity:.85;display:block;margin:0 auto 12px}
 .lightbox-close{display:block;margin:0 0 8px auto;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--text);font:inherit;font-size:24px;line-height:1;cursor:pointer;padding:4px 12px}
 .trailer{padding-top:0}.trailer-frame{max-width:800px}.trailer-frame video,.trailer-frame img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px}.trailer-frame [hidden]{display:none}.trailer-frame p{color:var(--muted);font-size:14px}
 @media(max-width:600px){.top nav{height:auto;min-height:60px;gap:8px}.brand{font-size:14px;gap:6px}.links{gap:10px}.links a{font-size:13px}.hero{min-height:0;background-position:62% center}.hero:before{background:linear-gradient(90deg,rgba(11,18,29,.96),rgba(11,18,29,.75))}.hero .wrap{padding-top:58px;padding-bottom:40px}.hero p{font-size:16px}.shots{grid-template-columns:1fr}section{padding:42px 0}.doc{overflow-wrap:anywhere}.btn{font-size:16px}}
+
+/* Steam-Logo: Valve-Vorgaben – unverändert, mind. 50 px hoch, frei stehend */
+.steam-logo{display:block;width:max-content;line-height:0;margin:20px 0}
+.steam-logo img{display:block;height:52px;width:auto}
+.steam-logo:focus-visible{outline:2px solid currentColor;outline-offset:6px}
+.tm{font-size:12px;line-height:1.4}
